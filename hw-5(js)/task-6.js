@@ -7,7 +7,7 @@ function getCube() {
     }
 
     let cube = n * n * n;
-    return `n в кубе равняется ${cube}`;
+    return `${n} в кубе равняется ${cube}`;
 }
 
 console.log(getCube());
