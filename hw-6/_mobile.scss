@@ -28,6 +28,7 @@
       text-align: center;
       display: grid;
       justify-content: center;
+      justify-items: center;
 
       h1 {
         max-width: 262px;
@@ -206,9 +207,12 @@
   }
 
   .footer {
+    height: 100px;
     min-height: 100px;
     &__name {
       font-size: 16px;
+      text-align: center;
+      padding-top: 40px;
     }
   }
 }
