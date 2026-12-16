@@ -29,7 +29,10 @@ html {
   width: 100%;
   min-height: 800px;
   margin: 0 auto;
-  padding: 196px 120px 44px;
+  padding-top: 196px;
+  padding-bottom: 44px;
+  padding-left: max(20px, calc(50% - 600px));
+  padding-right: max(20px, calc(50% - 600px));
   position: relative;
   overflow: hidden;
 
@@ -155,12 +158,12 @@ html {
     color: #ffffff;
     font-size: 64px;
     font-weight: 700;
-    padding-left: 119px;
+    padding-left: max(20px, calc(50% - 600px));
     padding-top: 94px;
   }
 
   &__paragraph {
-    padding-left: 119px;
+    padding-left: max(20px, calc(50% - 600px));
     padding-top: 24px;
     color: #ffffff;
     font-size: 24px;
@@ -209,8 +212,9 @@ html {
     align-items: start;
     padding-top: 72px;
     padding-bottom: 50px;
-    padding-left: 119px;
-    padding-right: 120px;
+    padding-left: max(20px, calc(50% - 600px));
+    padding-right: max(20px, calc(50% - 600px));
+    justify-items: center;
     position: relative;
     z-index: 2;
 
@@ -224,6 +228,17 @@ html {
       width: 100%;
       max-width: 378px;
       height: 473px;
+      transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+      position: relative;
+      z-index: 1;
+
+      &:hover {
+        transform: scale(1.05);
+        z-index: 10;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+      }
 
       &__img-wrapper {
         flex: 1 1 auto;
@@ -293,7 +308,7 @@ html {
   display: block;
   background-color: #202027;
   width: 100%;
-  padding-bottom: 100px;
+  padding-bottom: 144px;
   position: relative;
   overflow: hidden;
 
@@ -301,7 +316,7 @@ html {
     color: #ffffff;
     font-size: 64px;
     font-weight: 700;
-    padding-left: 119px;
+    padding-left: max(20px, calc(50% - 600px));
     padding-top: 46px;
   }
 
@@ -397,7 +412,7 @@ html {
     width: 35px;
     height: 35px;
   }
- 
+
   .Star-8 {
     position: absolute;
     top: 126px;
