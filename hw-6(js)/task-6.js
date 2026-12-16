@@ -1,4 +1,0 @@
-const arr = [9, 8, 7, 'a', 6, 5];
-arr.sort();
-const filteredArr = arr.filter(item => item !== 'a');
-console.log(filteredArr);
